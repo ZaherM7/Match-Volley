@@ -1,0 +1,74 @@
+<head>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    
+    <!-- Font Awesome -->
+    <script src="https://kit.fontawesome.com/14273d579a.js" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.5.0/font/bootstrap-icons.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Match !</title>
+    <script type="module" src="set.js"></script>
+</head>
+<header>
+
+    <nav class="bg-light navbar navbar-expand-md navbar-light fixed-top">
+        <div class="container">
+            <div class="collapse navbar-collapse justify-content-start" id="navbarNav">
+                <ul class="navbar-nav">
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" id="navbarDropdownMenuLink" role="button" data-bs-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                            Menu
+                        </a>
+                            <div class="dropdown-menu" aria-labelledby="navbarDropdownMenuLink">
+                                <a class="dropdown-item" href="#">Action</a>
+                                <a class="dropdown-item" href="#">Action 2</a>
+                                <a class="dropdown-item" href="#">Action 3</a>
+                            </div>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+</header>
+<body>
+    <div class="container-fluid" style="margin-top:75px">
+        <div id="set" class="row" style="height:50%;width:100%">
+            <div class="col-6 text-center py-2">
+                <div class="text-center text-primary fw-bolder py-2" style="font-size:3vw"><span id="equipe1"></span></div>
+                <div class="text-primary fw-bolder py-2 my-2 shadow rounded" style="height:50%;font-size:13vh"><span id="score-equipe-1"></span></div>
+                <button id="point-equipe-1" class="btn btn-primary rounded">Point</button>
+            </div>
+            <div class="col-6 text-center py-2">
+                <div class="text-center text-success fw-bolder py-2" style="font-size:3vw"><span id="equipe2"></span></div>
+                <div class="text-success fw-bolder py-2 my-2 shadow rounded" style="height:50%;font-size:13vh"><span id="score-equipe-2"></span></div>
+                <button id="point-equipe-2" class="btn btn-success rounded">Point</button>
+            </div>
+        </div>
+        <div id="entrantMatch" class="row" style="height:50%">
+            <div class="col-6 text-center rounded">
+                <div class="text-primary fw-bolder" style="height:50%;font-size:5vw">Locaux</div>
+                <input type="text" id="domicile" size="30vw" class="rounded" />
+            </div>
+            <div class="col-6 text-center rounded">
+                <div class="text-success fw-bolder mx-2" style="height:50%;font-size:5vw">Visiteurs</div>
+                <input type="text" id="exterieur" size="30vw" class="rounded" />
+            </div>
+        </div>
+        <div class="row my-4">
+            <div class="text-center py-2">
+                <button id="annuler" class="btn-danger rounded">Annuler dernière action</button>
+                <button id="validerfinset" class="btn-info rounded">Valider le set</button>
+                <button id="validerequipes" class="btn-info rounded">Valider les équipes</button>
+                <button id="echange" class="btn-info rounded">Echanger les équipes</button>
+            </div>
+        </div>
+        <div id="suivimatch" class="row my-4">
+            <div class="row my-4">
+            <span id="scoressets"></span>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.9.2/dist/umd/popper.min.js" ></script>
+</body>
